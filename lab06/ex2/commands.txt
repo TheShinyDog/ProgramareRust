@@ -1,0 +1,11 @@
+ping
+count a b c
+
+times
+TIMES
+pnig
+sum 10 20 5
+sum 10 abc
+times
+stop
+ping
